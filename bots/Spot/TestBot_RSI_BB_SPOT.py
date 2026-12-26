@@ -210,8 +210,8 @@ class  LongShortTrader():
         
 if __name__ == "__main__": # only if we run trader.py as a script, please do the following:
 
-    api_key = "iYVe0tfCC43lA64fLh2UnrEeEm0QlrMv3m2qCi7L4S9a7Q0LKuQAO6Ms9uLMPcKR"
-    secret_key = "qmhBrATuJIfLMty6VnyVZOGmV5Ek1NBoXKXemAhTxn9Mv1MkSzuH4N2QyJGh81gX"
+    api_key = "API KEY"
+    secret_key = "SECRET KEY"
 
     client = Client(api_key = api_key, api_secret = secret_key, tld = "com")
     
